@@ -1,0 +1,13 @@
+digraph G {
+graph [bgcolor="white", pad=.3, fontname="DejaVu Sans", labelloc=t, fontsize=20]; node [fontname="DejaVu Sans", fontsize=11, color="#36536b", style=filled, fillcolor="#edf4f8"]; edge [fontname="DejaVu Sans", fontsize=10, color="#36536b"];
+label="StockControl | Classes conceituais do domínio"; rankdir=LR; node [shape=record]; categorias [label="{Categoria|id : INT\lnome : VARCHAR(100)\ldescricao : VARCHAR(255)\l}"];
+fornecedores [label="{Fornecedor|id : INT\lnome : VARCHAR(150)\lcnpj : VARCHAR(14)\ltelefone : VARCHAR(20)\lemail : VARCHAR(150)\lendereco : VARCHAR(255)\lativo : BOOLEAN\lcriado_em : TIMESTAMP\l}"];
+usuarios [label="{Usuario|id : INT\lnome : VARCHAR(150)\lemail : VARCHAR(150)\lsenha : VARCHAR(255)\lativo : BOOLEAN\lcriado_em : TIMESTAMP\l}"];
+produtos [label="{Produto|id : INT\lnome : VARCHAR(150)\ldescricao : VARCHAR(255)\lsku : VARCHAR(50)\lquantidade : INT\lestoque_minimo : INT\lpreco_custo : DECIMAL(10,2)\lativo : BOOLEAN\lcriado_em : TIMESTAMP\l}"];
+movimentacoes [label="{Movimentacao|id : INT\ltipo : ENUM(ENTRADA,\lquantidade : INT\lobservacao : VARCHAR(255)\lcriado_em : TIMESTAMP\l}"];
+categorias -> produtos [dir=none,taillabel="1",headlabel="0..*",labeldistance=2];
+fornecedores -> produtos [dir=none,taillabel="1",headlabel="0..*",labeldistance=2];
+produtos -> movimentacoes [dir=none,taillabel="1",headlabel="0..*",labeldistance=2];
+usuarios -> movimentacoes [dir=none,taillabel="1",headlabel="0..*",labeldistance=2];
+
+}

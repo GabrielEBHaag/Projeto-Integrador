@@ -1,0 +1,4 @@
+digraph G {
+graph [bgcolor="white", pad=.3, fontname="DejaVu Sans", labelloc=t, fontsize=20]; node [fontname="DejaVu Sans", fontsize=11, color="#36536b", style=filled, fillcolor="#edf4f8"]; edge [fontname="DejaVu Sans", fontsize=10, color="#36536b"];
+label="StockControl | Casos de uso"; rankdir=LR; actor [label="Operador",shape=plaintext,style=""]; subgraph cluster_s {label="Sistema StockControl"; color="#7892a5"; node [shape=ellipse]; login [label="Autenticar / encerrar sessão"]; prod [label="Cadastrar, consultar, editar,\ninativar e reativar produtos"]; forn [label="Cadastrar, consultar, editar,\ninativar e reativar fornecedores"]; cat [label="Cadastrar e consultar categorias"]; ent [label="Registrar entrada"]; sai [label="Registrar saída"]; dash [label="Consultar estoque e alertas"]; hist [label="Consultar histórico"]; } actor -> {login prod forn cat ent sai dash hist} [dir=none];
+}
