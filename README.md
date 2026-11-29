@@ -146,6 +146,13 @@ O sistema encontra-se funcional em ambiente local, com código-fonte, documenta�
 
 ---
 
+## Entregáveis finais — Unidade IV
+
+- [Apresentação em PDF](StockControl_Unidade_IV_Final/StockControl/docs/unidade-4/StockControl_Apresentacao_Redesign.pdf)
+- [Relatório acadêmico em PDF](StockControl_Unidade_IV_Final/StockControl/docs/unidade-4/StockControl_Relatorio_Unidade_IV_Conferido.pdf)
+- [Produção científica](StockControl_Unidade_IV_Final/StockControl/docs/unidade-4/StockControl_Producao_Cientifica.pdf)
+- [Diagrama de sequência UML](StockControl_Unidade_IV_Final/StockControl/docs/unidade-4/diagramas/05_sequencia_movimentacao.png)
+
 **StockControl — Projeto Integrador**
 
 Análise e Desenvolvimento de Sistemas — UCEFF
